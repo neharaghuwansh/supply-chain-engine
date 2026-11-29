@@ -61,7 +61,7 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("https://supply-chain-frontend-mnly.onrender.com")
+                List.of("https://supply-chain-frontend-mmly.onrender.com")
         );
 
         configuration.setAllowedMethods(
