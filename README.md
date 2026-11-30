@@ -238,7 +238,6 @@ By combining batch-level inventory tracking, FEFO-based stock handling, expiry r
 ## 📸 Application Screenshots
 
 ### 1. Dashboard
-<img src="screenshots/Screenshot%202026-11-30%20171924.png" width="100%">
 <img src="screenshots/Screenshot%202026-11-30%20172137.png" width="100%">
 
 ### 2. Product Management
