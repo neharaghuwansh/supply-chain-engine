@@ -235,6 +235,40 @@ By combining batch-level inventory tracking, FEFO-based stock handling, expiry r
 
 ---
 
+## 📸 Application Screenshots
+
+### 1. Dashboard
+<img src="screenshots/Screenshot%202026-11-30%20171924.png" width="100%">
+<img src="screenshots/Screenshot%202026-11-30%20172137.png" width="100%">
+
+### 2. Product Management
+<img src="screenshots/Screenshot%202026-11-30%20172233.png" width="100%">
+<img src="screenshots/Screenshot%202026-11-30%20172310.png" width="100%">
+
+### 3. Batch Management
+<img src="screenshots/Screenshot%202026-11-30%20172506.png" width="100%">
+<img src="screenshots/Screenshot%202026-11-30%20172550.png" width="100%">
+
+### 4. Low Stock Monitoring
+<img src="screenshots/Screenshot%202026-11-30%20172617.png" width="100%">
+
+### 5. AI Invoice Scanner
+<img src="screenshots/Screenshot%202026-11-30%20172645.png" width="100%">
+<img src="screenshots/Screenshot%202026-11-30%20172711.png" width="100%">
+
+### 6. Analytics & Reports
+<img src="screenshots/Screenshot%202026-11-30%20172757.png" width="100%">
+<img src="screenshots/Screenshot%202026-11-30%20172817.png" width="100%">
+
+### 7. Point of Sale (POS)
+<img src="screenshots/Screenshot%202026-11-30%20173003.png" width="100%">
+<img src="screenshots/Screenshot%202026-11-30%20172847.png" width="100%">
+
+### 8. Sales History
+<img src="screenshots/Screenshot%202026-11-30%20172913.png" width="100%">
+
+---
+
 ## 👩‍💻 Developed With
 
 **Java | Spring Boot | React | PostgreSQL | Docker | Spring Security | JWT | Spring AI**
